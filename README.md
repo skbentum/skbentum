@@ -13,11 +13,19 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+I'm a Data Analyst and Credit Risk Professional with a background in Actuarial Science and experience applying data to solve real business problems in financial services.
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+My work sits at the intersection of finance, analytics, and technology. I specialize in transforming raw, complex datasets into actionable insights that support better decision-making. Whether it's analyzing credit portfolios, building interactive dashboards, automating reporting workflows, or developing predictive models, I enjoy using data to create measurable business value.
 
-When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating content, hiking, mentoring others, etc.]. I love the "aha!" moment when data reveals something new and useful.
+What you'll find here
+📊 Data analysis projects using Python, SQL, Excel, and Power BI
+📈 Exploratory Data Analysis (EDA) and statistical analysis
+🤖 Machine learning projects for business and credit risk applications
+📉 Data visualization and dashboard development
+⚡ Workflow automation and reporting solutions
+💼 Real-world finance, lending, and portfolio analytics projects
+
+I'm always open to collaborating on interesting projects and connecting with professionals who are passionate about data, finance, and technology.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
