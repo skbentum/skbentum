@@ -1,60 +1,118 @@
-## Hi there, I'm Samuel Bentum 👋
+# Hi there, I'm Samuel Bentum 👋
 
 <div align="center">
-  <!--  You can customize the typing text in the "lines=" section of the URL below -->
-  <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Business+Intelligence;Turning+Data+into+Actionable+Insights;Finance&Credit Risk;[Your+Experience+or+Tagline]" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=2E9EF7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+Business+Intelligence;Credit+Risk+%26+Portfolio+Analytics;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Transforming+Data+into+Business+Decisions;Building+Data+Solutions+That+Create+Impact" alt="Typing SVG"/>
 </div>
 
-<!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
-  <a href="https://linkedin.com/in/samuelbentum08"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="mailto:samuelbentum08@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
+  <a href="https://linkedin.com/in/samuelbentum08">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:samuelbentum08@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"/>
+  </a>
 </p>
 
-## 🚀 About Me 
-I'm a Data Analyst and Credit Risk Professional with a background in Actuarial Science and experience applying data to solve real business problems in financial services.
+---
 
-My work sits at the intersection of finance, analytics, and technology. I specialize in transforming raw, complex datasets into actionable insights that support better decision-making. Whether it's analyzing credit portfolios, building interactive dashboards, automating reporting workflows, or developing predictive models, I enjoy using data to create measurable business value.
+## 🚀 About Me
 
-What you'll find here
-📊 Data analysis projects using Python, SQL, Excel, and Power BI
-📈 Exploratory Data Analysis (EDA) and statistical analysis
-🤖 Machine learning projects for business and credit risk applications
-📉 Data visualization and dashboard development
-⚡ Workflow automation and reporting solutions
-💼 Real-world finance, lending, and portfolio analytics projects
+I'm a **Data Analyst** and **Credit Risk Professional** with a background in **Actuarial Science** and experience using data to solve business problems in financial services.
 
-I'm always open to collaborating on interesting projects and connecting with professionals who are passionate about data, finance, and technology.
+Currently, I work in **Credit Underwriting and Portfolio Risk Analysis**, where I leverage analytics to support lending decisions, monitor portfolio performance, and improve operational efficiency.
 
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://skbentum.github.io/)
-      
-## 🔭 What I'm Currently Working On 
+I enjoy transforming messy datasets into actionable insights through data visualization, automation, statistical analysis, and machine learning. My goal is simple: **help businesses make better decisions with data.**
 
-- **Project A:** Building a fraud detection model in Python
+### 📌 What you'll find here
 
-## 🌱 Currently Learning 
+- 📊 Data Analysis with Python, SQL, Excel & Power BI
+- 📈 Exploratory Data Analysis (EDA)
+- 🤖 Machine Learning Projects
+- 📉 Interactive Dashboards
+- ⚡ Data Cleaning & Automation
+- 💳 Credit Risk & Portfolio Analytics
+- 📚 Continuous learning projects from DataCamp and real-world case studies
 
-- Machine learning techniques in Scikit-learn
+---
 
-## 🛠️ Technical Skillset
+## 🌐 Portfolio
 
-<!-- This section uses Shields.io badges. You can customize them or create your own!-->
+➡️ **https://skbentum.github.io/**
 
-#### Data Analysis & Visualization
-<p>
-  <!-- 💡 Go to Shields.io to create your own badges -->
-  <img src="https://img.shields.io/badge/SQL-Intermediate-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge">
-  <img src="https://img.shields.io/badge/Power%20BI-Intermediate-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
-  <img src="https://img.shields.io/badge/Excel-Advanced-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
+---
 
-#### Programming & Automation
-<p>
-  <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
+## 🔭 Currently Working On
 
-#### Business Intelligence & Analytics
-<p>
-  <img src="https://img.shields.io/badge/Statistical%20Analysis-Intermediate-4ECDC4?style=flat" alt="Statistical Analysis Skill Badge">
-  <img src="https://img.shields.io/badge/Predictive%20Modeling-Beginner-45B7D1?style=flat" alt="Predictive Modeling Skill Badge">
+- Fraud Detection using Machine Learning
+- End-to-End Credit Risk Analytics Projects
+- Building portfolio-ready Python projects
+
+---
+
+## 🌱 Currently Learning
+
+- Machine Learning with Scikit-learn
+- Feature Engineering
+- Model Evaluation & Deployment
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Analytics
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+### Machine Learning
+
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn)
+
+---
+
+## 📜 Certifications
+
+- Google Professional Data Analytics Certificate
+- DataCamp Data Analyst Track
+- Financial Markets — Yale University
+- McKinsey Forward Program
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=skbentum&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skbentum&layout=compact&theme=tokyonight"/>
+
 </p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=skbentum&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on projects involving:
+
+- Data Analytics
+- Business Intelligence
+- Credit Risk Analytics
+- Financial Data Science
+- Machine Learning
+
+Feel free to connect on LinkedIn or explore my repositories!
